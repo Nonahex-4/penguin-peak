@@ -1,4 +1,3 @@
-markdown
 # 🐧 Penguin Peak - ASCII Climber
 
 Przeglądarkowa gra zręcznościowa z klikanym interfejsem, w której pomagasz pingwinowi wspiąć się na 100-metrowy szczyt, aby zdobyć rybkę.
